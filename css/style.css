@@ -1,0 +1,139 @@
+/* all common css start */
+*{
+    margin:0;
+    padding:0;
+    outline:0;
+    box-sizing:border-box;
+    font-family: "Lato", sans-serif;
+    /* background: #1E1E1E; */
+}
+body{
+    /* background: #1E1E1E; */
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+a.a:hover{
+    text-decoration: none;
+    display:inline-block;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin:0;
+    padding:0;
+    line-height: 0.8;
+}
+/* all common css end */
+
+/* ============================ */
+
+/* countdown end */
+
+/* slider start */
+.overly{
+    padding:250px;
+    background: rgba(0, 0, 0, 0.5);
+}
+.sliderOne{
+    background: url(../images/gd1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    /* padding:250px; */
+}
+.sliderTwo{
+    background: url(../images/gd2.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    /* padding:250px; */
+}
+.sliderThree{
+    background: url(../images/gd3.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size:cover;
+    /* padding:250px; */
+}
+.prev{
+    font-size: 50px;
+    color:white;
+    position:absolute;
+    top:50%;
+    left: 25px;
+    transform: translateY(-50%);
+    z-index: 111;
+}
+.next{
+    font-size: 50px;
+    color:white;
+    position:absolute;
+    top:50%;
+    right: 25px;
+    transform: translateY(-50%);
+    z-index: 111;
+
+}
+
+ .slick-dots {
+  display: flex;
+  justify-content: space-between;
+  width: 8%;
+  margin-left: 44%;
+  margin-top: -5%;
+}
+ #slick-slide-control00 {
+  border: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 10px;
+  background: none;
+}
+#slick-slide-control00::after {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  background: rgb(123, 58, 170);
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  content: "";
+ }
+#slick-slide-control01 {
+  border: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 10px;
+  background: none;
+}
+ #slick-slide-control01::after {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  background: rgb(124, 69, 206);
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  content: "";
+}
+#slick-slide-control02 {
+  border: none;
+  cursor: pointer;
+  position: relative;
+  font-size: 10px;
+  background: none;
+}
+#slick-slide-control02::after {
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  background: rgb(77, 58, 170);
+  height: 15px;
+  width: 15px;
+  border-radius: 50%;
+  content: "";
+} 
+
+/* slider end */
